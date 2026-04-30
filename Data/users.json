@@ -1,8 +1,9 @@
 [
-    {
-        "id": "c09162a1-c6dc-4ed2-bf33-fa9db1eb011f",
-        "username": "Alibek",
-        "email": "aminboyevalibek49@gmail.com",
-        "password": "$2b$12$Un6ZbhAqjMNHiDq2QmOZJO1MxjdudnjCGcEdFMGaMJcj53SrDfihm"
-    }
+  {
+    "id": "c09162a1-c6dc-4ed2-bf33-fa9db1eb011f",
+    "username": "Alibek",
+    "email": "aminboyevalibek49@gmail.com",
+    "password": "$2b$12$Un6ZbhAqjMNHiDq2QmOZJO1MxjdudnjCGcEdFMGaMJcj53SrDfihm",
+    "otp": "125795"
+  }
 ]
